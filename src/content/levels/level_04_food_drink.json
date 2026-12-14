@@ -1,0 +1,78 @@
+{
+  "id": "level-04",
+  "number": 4,
+  "title": "Food & Drink",
+  "description": "Ask for tea, water, and a simple meal.",
+  "phrases": [
+    {
+      "id": "l4-01",
+      "hanzi": "你喝茶吗",
+      "pinyin": "nǐ hē chá ma",
+      "english": "Do you drink tea?",
+      "words": [
+        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you" },
+        { "hanzi": "喝", "pinyin": "hē", "meaning": "to drink" },
+        { "hanzi": "茶", "pinyin": "chá", "meaning": "tea" },
+        { "hanzi": "吗", "pinyin": "ma", "meaning": "question particle" }
+      ]
+    },
+    {
+      "id": "l4-02",
+      "hanzi": "我喝茶",
+      "pinyin": "wǒ hē chá",
+      "english": "I drink tea",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "喝", "pinyin": "hē", "meaning": "to drink" },
+        { "hanzi": "茶", "pinyin": "chá", "meaning": "tea" }
+      ]
+    },
+    {
+      "id": "l4-03",
+      "hanzi": "我喝水",
+      "pinyin": "wǒ hē shuǐ",
+      "english": "I drink water",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "喝", "pinyin": "hē", "meaning": "to drink" },
+        { "hanzi": "水", "pinyin": "shuǐ", "meaning": "water" }
+      ]
+    },
+    {
+      "id": "l4-04",
+      "hanzi": "你吃饭吗",
+      "pinyin": "nǐ chī fàn ma",
+      "english": "Do you eat?",
+      "words": [
+        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you" },
+        { "hanzi": "吃", "pinyin": "chī", "meaning": "to eat" },
+        { "hanzi": "饭", "pinyin": "fàn", "meaning": "meal; rice" },
+        { "hanzi": "吗", "pinyin": "ma", "meaning": "question particle" }
+      ]
+    },
+    {
+      "id": "l4-05",
+      "hanzi": "我吃饭",
+      "pinyin": "wǒ chī fàn",
+      "english": "I eat",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "吃", "pinyin": "chī", "meaning": "to eat" },
+        { "hanzi": "饭", "pinyin": "fàn", "meaning": "meal; rice" }
+      ]
+    },
+    {
+      "id": "l4-06",
+      "hanzi": "我要一杯茶",
+      "pinyin": "wǒ yào yī bēi chá",
+      "english": "I want a cup of tea",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "要", "pinyin": "yào", "meaning": "to want" },
+        { "hanzi": "一", "pinyin": "yī", "meaning": "one" },
+        { "hanzi": "杯", "pinyin": "bēi", "meaning": "cup" },
+        { "hanzi": "茶", "pinyin": "chá", "meaning": "tea" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "level-07",
+  "number": 7,
+  "title": "Shopping",
+  "description": "Ask a price and choose what you want.",
+  "phrases": [
+    {
+      "id": "l7-01",
+      "hanzi": "这个多少钱",
+      "pinyin": "zhège duōshao qián",
+      "english": "How much is this?",
+      "words": [
+        { "hanzi": "这个", "pinyin": "zhège", "meaning": "this; this one" },
+        { "hanzi": "多少", "pinyin": "duōshao", "meaning": "how much; how many" },
+        { "hanzi": "钱", "pinyin": "qián", "meaning": "money" }
+      ]
+    },
+    {
+      "id": "l7-02",
+      "hanzi": "那个多少钱",
+      "pinyin": "nàge duōshao qián",
+      "english": "How much is that?",
+      "words": [
+        { "hanzi": "那个", "pinyin": "nàge", "meaning": "that; that one" },
+        { "hanzi": "多少", "pinyin": "duōshao", "meaning": "how much; how many" },
+        { "hanzi": "钱", "pinyin": "qián", "meaning": "money" }
+      ]
+    },
+    {
+      "id": "l7-03",
+      "hanzi": "我要买这个",
+      "pinyin": "wǒ yào mǎi zhège",
+      "english": "I want to buy this",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "要", "pinyin": "yào", "meaning": "to want" },
+        { "hanzi": "买", "pinyin": "mǎi", "meaning": "to buy" },
+        { "hanzi": "这个", "pinyin": "zhège", "meaning": "this; this one" }
+      ]
+    },
+    {
+      "id": "l7-04",
+      "hanzi": "我要买那个",
+      "pinyin": "wǒ yào mǎi nàge",
+      "english": "I want to buy that",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "要", "pinyin": "yào", "meaning": "to want" },
+        { "hanzi": "买", "pinyin": "mǎi", "meaning": "to buy" },
+        { "hanzi": "那个", "pinyin": "nàge", "meaning": "that; that one" }
+      ]
+    },
+    {
+      "id": "l7-05",
+      "hanzi": "太贵了",
+      "pinyin": "tài guì le",
+      "english": "It is too expensive",
+      "words": [
+        { "hanzi": "太", "pinyin": "tài", "meaning": "too" },
+        { "hanzi": "贵", "pinyin": "guì", "meaning": "expensive" },
+        { "hanzi": "了", "pinyin": "le", "meaning": "change-of-state particle" }
+      ]
+    },
+    {
+      "id": "l7-06",
+      "hanzi": "这个很便宜",
+      "pinyin": "zhège hěn piányi",
+      "english": "This is very cheap",
+      "words": [
+        { "hanzi": "这个", "pinyin": "zhège", "meaning": "this; this one" },
+        { "hanzi": "很", "pinyin": "hěn", "meaning": "very" },
+        { "hanzi": "便宜", "pinyin": "piányi", "meaning": "cheap" }
+      ]
+    },
+    {
+      "id": "l7-07",
+      "hanzi": "你有钱吗",
+      "pinyin": "nǐ yǒu qián ma",
+      "english": "Do you have money?",
+      "words": [
+        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you" },
+        { "hanzi": "有", "pinyin": "yǒu", "meaning": "to have" },
+        { "hanzi": "钱", "pinyin": "qián", "meaning": "money" },
+        { "hanzi": "吗", "pinyin": "ma", "meaning": "question particle" }
+      ]
+    }
+  ]
+}

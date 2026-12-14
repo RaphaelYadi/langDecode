@@ -1,0 +1,86 @@
+{
+  "id": "level-09",
+  "number": 9,
+  "title": "Weather",
+  "description": "Describe the weather and the seasons around you.",
+  "phrases": [
+    {
+      "id": "l9-01",
+      "hanzi": "今天天气很好",
+      "pinyin": "jīntiān tiānqì hěn hǎo",
+      "english": "The weather is good today",
+      "words": [
+        { "hanzi": "今天", "pinyin": "jīntiān", "meaning": "today" },
+        { "hanzi": "天气", "pinyin": "tiānqì", "meaning": "weather" },
+        { "hanzi": "很", "pinyin": "hěn", "meaning": "very" },
+        { "hanzi": "好", "pinyin": "hǎo", "meaning": "good; well" }
+      ]
+    },
+    {
+      "id": "l9-02",
+      "hanzi": "今天下雨",
+      "pinyin": "jīntiān xiàyǔ",
+      "english": "It is raining today",
+      "words": [
+        { "hanzi": "今天", "pinyin": "jīntiān", "meaning": "today" },
+        { "hanzi": "下雨", "pinyin": "xiàyǔ", "meaning": "to rain; rain" }
+      ]
+    },
+    {
+      "id": "l9-03",
+      "hanzi": "明天是晴天",
+      "pinyin": "míngtiān shì qíngtiān",
+      "english": "Tomorrow is sunny",
+      "words": [
+        { "hanzi": "明天", "pinyin": "míngtiān", "meaning": "tomorrow" },
+        { "hanzi": "是", "pinyin": "shì", "meaning": "to be" },
+        { "hanzi": "晴天", "pinyin": "qíngtiān", "meaning": "sunny day" }
+      ]
+    },
+    {
+      "id": "l9-04",
+      "hanzi": "今天很冷",
+      "pinyin": "jīntiān hěn lěng",
+      "english": "It is cold today",
+      "words": [
+        { "hanzi": "今天", "pinyin": "jīntiān", "meaning": "today" },
+        { "hanzi": "很", "pinyin": "hěn", "meaning": "very" },
+        { "hanzi": "冷", "pinyin": "lěng", "meaning": "cold" }
+      ]
+    },
+    {
+      "id": "l9-05",
+      "hanzi": "明天很热",
+      "pinyin": "míngtiān hěn rè",
+      "english": "Tomorrow is hot",
+      "words": [
+        { "hanzi": "明天", "pinyin": "míngtiān", "meaning": "tomorrow" },
+        { "hanzi": "很", "pinyin": "hěn", "meaning": "very" },
+        { "hanzi": "热", "pinyin": "rè", "meaning": "hot" }
+      ]
+    },
+    {
+      "id": "l9-06",
+      "hanzi": "我不喜欢下雨",
+      "pinyin": "wǒ bù xǐhuan xiàyǔ",
+      "english": "I do not like rain",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "不", "pinyin": "bù", "meaning": "not" },
+        { "hanzi": "喜欢", "pinyin": "xǐhuan", "meaning": "to like" },
+        { "hanzi": "下雨", "pinyin": "xiàyǔ", "meaning": "to rain; rain" }
+      ]
+    },
+    {
+      "id": "l9-07",
+      "hanzi": "北京很冷",
+      "pinyin": "Běijīng hěn lěng",
+      "english": "Beijing is cold",
+      "words": [
+        { "hanzi": "北京", "pinyin": "Běijīng", "meaning": "Beijing" },
+        { "hanzi": "很", "pinyin": "hěn", "meaning": "very" },
+        { "hanzi": "冷", "pinyin": "lěng", "meaning": "cold" }
+      ]
+    }
+  ]
+}

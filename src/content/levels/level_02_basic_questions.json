@@ -1,0 +1,65 @@
+{
+  "id": "level-02",
+  "number": 2,
+  "title": "Basic Questions",
+  "description": "Reuse greeting words in simple questions.",
+  "phrases": [
+    {
+      "id": "l2-01",
+      "hanzi": "我叫小明",
+      "pinyin": "wǒ jiào Xiǎomíng",
+      "english": "My name is Xiaoming",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "叫", "pinyin": "jiào", "meaning": "to be called" },
+        { "hanzi": "小明", "pinyin": "Xiǎomíng", "meaning": "Xiaoming (a name)" }
+      ]
+    },
+    {
+      "id": "l2-02",
+      "hanzi": "你是老师吗",
+      "pinyin": "nǐ shì lǎoshī ma",
+      "english": "Are you a teacher?",
+      "words": [
+        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you" },
+        { "hanzi": "是", "pinyin": "shì", "meaning": "to be" },
+        { "hanzi": "老师", "pinyin": "lǎoshī", "meaning": "teacher" },
+        { "hanzi": "吗", "pinyin": "ma", "meaning": "question particle" }
+      ]
+    },
+    {
+      "id": "l2-03",
+      "hanzi": "谢谢老师",
+      "pinyin": "xièxie lǎoshī",
+      "english": "Thank you, teacher",
+      "words": [
+        { "hanzi": "谢谢", "pinyin": "xièxie", "meaning": "thank you; thanks" },
+        { "hanzi": "老师", "pinyin": "lǎoshī", "meaning": "teacher" }
+      ]
+    },
+    {
+      "id": "l2-04",
+      "hanzi": "他叫什么名字",
+      "pinyin": "tā jiào shénme míngzi",
+      "english": "What is his name?",
+      "words": [
+        { "hanzi": "他", "pinyin": "tā", "meaning": "he; him" },
+        { "hanzi": "叫", "pinyin": "jiào", "meaning": "to be called" },
+        { "hanzi": "什么", "pinyin": "shénme", "meaning": "what" },
+        { "hanzi": "名字", "pinyin": "míngzi", "meaning": "name" }
+      ]
+    },
+    {
+      "id": "l2-05",
+      "hanzi": "很高兴认识你",
+      "pinyin": "hěn gāoxìng rènshi nǐ",
+      "english": "Nice to meet you",
+      "words": [
+        { "hanzi": "很", "pinyin": "hěn", "meaning": "very" },
+        { "hanzi": "高兴", "pinyin": "gāoxìng", "meaning": "happy; glad" },
+        { "hanzi": "认识", "pinyin": "rènshi", "meaning": "to know; to meet" },
+        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you" }
+      ]
+    }
+  ]
+}

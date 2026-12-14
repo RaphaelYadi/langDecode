@@ -1,0 +1,93 @@
+{
+  "id": "level-12",
+  "number": 12,
+  "title": "Work & Study",
+  "description": "Talk about school, jobs, and everyday commitments.",
+  "phrases": [
+    {
+      "id": "l12-01",
+      "hanzi": "我在学校学习中文",
+      "pinyin": "wǒ zài xuéxiào xuéxí Zhōngwén",
+      "english": "I study Chinese at school",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "在", "pinyin": "zài", "meaning": "at; in; to be located" },
+        { "hanzi": "学校", "pinyin": "xuéxiào", "meaning": "school" },
+        { "hanzi": "学习", "pinyin": "xuéxí", "meaning": "to study" },
+        { "hanzi": "中文", "pinyin": "Zhōngwén", "meaning": "Chinese language" }
+      ]
+    },
+    {
+      "id": "l12-02",
+      "hanzi": "你是学生吗",
+      "pinyin": "nǐ shì xuésheng ma",
+      "english": "Are you a student?",
+      "words": [
+        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you" },
+        { "hanzi": "是", "pinyin": "shì", "meaning": "to be" },
+        { "hanzi": "学生", "pinyin": "xuésheng", "meaning": "student" },
+        { "hanzi": "吗", "pinyin": "ma", "meaning": "question particle" }
+      ]
+    },
+    {
+      "id": "l12-03",
+      "hanzi": "我是老师",
+      "pinyin": "wǒ shì lǎoshī",
+      "english": "I am a teacher",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "是", "pinyin": "shì", "meaning": "to be" },
+        { "hanzi": "老师", "pinyin": "lǎoshī", "meaning": "teacher" }
+      ]
+    },
+    {
+      "id": "l12-04",
+      "hanzi": "他工作很忙",
+      "pinyin": "tā gōngzuò hěn máng",
+      "english": "He is very busy at work",
+      "words": [
+        { "hanzi": "他", "pinyin": "tā", "meaning": "he; him" },
+        { "hanzi": "工作", "pinyin": "gōngzuò", "meaning": "work; job" },
+        { "hanzi": "很", "pinyin": "hěn", "meaning": "very" },
+        { "hanzi": "忙", "pinyin": "máng", "meaning": "busy" }
+      ]
+    },
+    {
+      "id": "l12-05",
+      "hanzi": "我喜欢学习中文",
+      "pinyin": "wǒ xǐhuan xuéxí Zhōngwén",
+      "english": "I like studying Chinese",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "喜欢", "pinyin": "xǐhuan", "meaning": "to like" },
+        { "hanzi": "学习", "pinyin": "xuéxí", "meaning": "to study" },
+        { "hanzi": "中文", "pinyin": "Zhōngwén", "meaning": "Chinese language" }
+      ]
+    },
+    {
+      "id": "l12-06",
+      "hanzi": "你今天上班吗",
+      "pinyin": "nǐ jīntiān shàngbān ma",
+      "english": "Are you working today?",
+      "words": [
+        { "hanzi": "你", "pinyin": "nǐ", "meaning": "you" },
+        { "hanzi": "今天", "pinyin": "jīntiān", "meaning": "today" },
+        { "hanzi": "上班", "pinyin": "shàngbān", "meaning": "to go to work" },
+        { "hanzi": "吗", "pinyin": "ma", "meaning": "question particle" }
+      ]
+    },
+    {
+      "id": "l12-07",
+      "hanzi": "我家在学校后面",
+      "pinyin": "wǒ jiā zài xuéxiào hòumiàn",
+      "english": "My home is behind the school",
+      "words": [
+        { "hanzi": "我", "pinyin": "wǒ", "meaning": "I; me" },
+        { "hanzi": "家", "pinyin": "jiā", "meaning": "home; family" },
+        { "hanzi": "在", "pinyin": "zài", "meaning": "at; in; to be located" },
+        { "hanzi": "学校", "pinyin": "xuéxiào", "meaning": "school" },
+        { "hanzi": "后面", "pinyin": "hòumiàn", "meaning": "behind; in back" }
+      ]
+    }
+  ]
+}
